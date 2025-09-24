@@ -8,14 +8,13 @@ Senior Software Engineer. Not currently seeking a role.
 SF Bay Area, CA
 
 ## Contact
-**<tony@tonyxie.co>** | [**LinkedIn**](https://linkedin.com/in/tianyi-xie) | [**GitHub**](https://github.com/txie1993)
+**<tony@tonyxie.co>** | [**LinkedIn**](https://linkedin.com/in/tonyxiedotco) | [**GitHub**](https://github.com/txie1993)
 
 
 ## Additional Info
 - US Citizen
 - No Disabilities
 - Not a Veteran
-- Full Legal Name is Tianyi Xie, but Tony is strongly preferred
 
 ## Skills
 - **Backend:**
